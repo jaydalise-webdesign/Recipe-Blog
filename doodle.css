@@ -1,0 +1,36 @@
+body {background-color:beige;}
+
+h1 {background-color: bisque;}
+h5 {background-color: blanchedalmond;}
+
+.table1 {background-color:#f5d6b2;
+}
+
+.table2 {background-color:#f5d6b2; }
+
+p {background-color: bisque;}
+
+
+
+.circle {
+  width: 42px;         
+  height: 35px;       
+  background-color: #e6c59d; 
+  border-radius: 118%; 
+}
+
+.circle2 {
+  width: 842px;         
+  height: 589px;       
+  background-color: #e6c59d; 
+    border-radius: 142%; 
+    position:relative;
+    left:272px;
+    top:-573px;
+    z-index: -31;
+   
+    
+   
+
+}
+ 

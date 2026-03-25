@@ -1,0 +1,33 @@
+body {background-color: #eac66e;}
+
+.centerTable {background-color: antiquewhite;}
+
+
+
+.circle3 {
+  width: 842px;         
+  height: 182px;       
+  background-color: #f6eaab; 
+    border-radius: 11%; 
+    position:relative;
+    left:272px;
+    top:-720px;
+    z-index: -31;
+    opacity:0.5;
+}
+    
+h1 {background-color: #fffda2;}
+h5 {background-color: #f6eaab;}
+
+.circle4 {
+  width: 867px;         
+  height: 644px;       
+  background-color: #f6eaab; 
+    border-radius: 11%; 
+    position:relative;
+    left:272px;
+    top:-908px;
+    z-index: -31;
+    opacity:0.5;}
+
+.table2{ background-color: #f6eaab;}
